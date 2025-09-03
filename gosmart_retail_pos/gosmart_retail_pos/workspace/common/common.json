@@ -1,0 +1,38 @@
+{
+ "charts": [],
+ "content": "[{\"id\":\"5H8q3CmOSi\",\"type\":\"header\",\"data\":{\"text\":\"<span class=\\\"h4\\\">Common</span>\",\"col\":12}},{\"id\":\"SkIaNVNzYa\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Items\",\"col\":3}}]",
+ "creation": "2025-08-31 13:59:19.317970",
+ "custom_blocks": [],
+ "docstatus": 0,
+ "doctype": "Workspace",
+ "for_user": "",
+ "hide_custom": 0,
+ "icon": "customization",
+ "idx": 0,
+ "indicator_color": "green",
+ "is_hidden": 0,
+ "label": "Common",
+ "links": [],
+ "modified": "2025-09-02 14:01:04.273469",
+ "modified_by": "Administrator",
+ "module": "Gosmart Retail Pos",
+ "name": "Common",
+ "number_cards": [],
+ "owner": "Administrator",
+ "parent_page": "Go-Smart-POS",
+ "public": 1,
+ "quick_lists": [],
+ "roles": [],
+ "sequence_id": 26.0,
+ "shortcuts": [
+  {
+   "color": "Green",
+   "doc_view": "List",
+   "label": "Items",
+   "link_to": "Item",
+   "stats_filter": "[]",
+   "type": "DocType"
+  }
+ ],
+ "title": "Common"
+}

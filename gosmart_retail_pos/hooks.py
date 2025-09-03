@@ -1,5 +1,7 @@
+from . import __version__ as app_version
+
 app_name = "gosmart_retail_pos"
-app_title = "Gosmart Retail Pos"
+app_title = "Gosmart Retail POS"
 app_publisher = "Gharieb Khalifa"
 app_description = "A Custom POS Based on ERPNext"
 app_email = "blacksnow.soon@gmail.com"

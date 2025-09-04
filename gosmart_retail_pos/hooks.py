@@ -13,18 +13,18 @@ app_license = "mit"
 # required_apps = []
 
 # Each item in the list will be shown as an app in the apps page
-# add_to_apps_screen = [
-# 	{
-# 		"name": "gosmart_retail_pos",
-# 		"logo": "/assets/gosmart_retail_pos/logo.png",
-# 		"title": "Gosmart Retail Pos",
-# 		"route": "/gosmart_retail_pos",
-# 		"has_permission": "gosmart_retail_pos.api.permission.has_app_permission"
-# 	}
-# ]
+add_to_apps_screen = [
+	{
+		"name": "gosmart_retail_pos",
+		"logo": "/assets/gosmart_retail_pos/images/go-150-170.png",
+		"title": "Gosmart Retail POS",
+		"route": "/app/go-smart-pos",
+		# "has_permission": "gosmart_retail_pos.api.permission.has_app_permission"
+	}
+]
 
 # Includes in <head>
-# ------------------
+# --------------------------------------------------------------------------------
 
 # include js, css files in header of desk.html
 # app_include_css = "/assets/gosmart_retail_pos/css/gosmart_retail_pos.css"

@@ -1,6 +1,6 @@
 {
  "charts": [],
- "content": "[{\"type\":\"header\",\"data\":{\"text\":\"Go-Smart-POS\"}}]",
+ "content": "[{\"id\":\"DIv_8T9ZZm\",\"type\":\"header\",\"data\":{\"text\":\"<span class=\\\"h4\\\">Go-Smart-POS</span>\",\"col\":12}}]",
  "creation": "2025-08-31 12:52:20.633218",
  "custom_blocks": [],
  "docstatus": 0,
@@ -13,7 +13,7 @@
  "is_hidden": 0,
  "label": "Go-Smart-POS",
  "links": [],
- "modified": "2025-09-02 14:08:39.756285",
+ "modified": "2025-09-04 22:49:10.421988",
  "modified_by": "Administrator",
  "module": "Gosmart Retail Pos",
  "name": "Go-Smart-POS",
@@ -22,11 +22,7 @@
  "parent_page": "",
  "public": 1,
  "quick_lists": [],
- "roles": [
-  {
-   "role": "All"
-  }
- ],
+ "roles": [],
  "sequence_id": 22.0,
  "shortcuts": [],
  "title": "Go-Smart-POS"

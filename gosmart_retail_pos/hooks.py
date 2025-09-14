@@ -7,6 +7,80 @@ app_description = "A Custom POS Based on ERPNext"
 app_email = "blacksnow.soon@gmail.com"
 app_license = "mit"
 
+fixtures=[
+	'Translation',
+	"Warehouse",
+	"Item Group",
+	"Item",
+	"Custom HTML Block",
+	"Mode of Payment",
+	{
+		"dt": "Company",
+		"filters": [
+			["name", "in", [
+				"Simple POS - Go Smart"
+			]
+			]
+		]
+	},
+	{
+		"dt": "Account",
+		"filters": [
+			["company", "in", [
+				"Simple POS - Go Smart"
+			]
+			]
+		]
+	},
+	{
+		"dt": "Cost Center",
+		"filters": [
+			["company", "in", [
+				"Simple POS - Go Smart"
+			]
+			]
+		]
+	},
+	{
+		"dt": "Role Profile",
+		"filters": [
+			["name", "in", [
+				"POS User Profile",
+				"POS Manager Profile",
+				"POS System Manager Profile"
+			]
+			]
+		]
+	},
+	{
+		"dt": "Customer",
+		"filters": [
+			["name", "in", [
+				"Direct Sale"
+			]
+			]
+		]
+	},
+	{
+		"dt": "POS Profile",
+		"filters": [
+			["name", "in", [
+				"Casher Shift"
+			]
+			]
+		]
+	},
+	{
+		"dt": "Role",
+		"filters": [
+			["name", "in", [
+				"POS User",
+				"POS Manager",
+				"POS System Manager"
+			]]
+		]
+	}
+]
 # Apps
 # ------------------
 
@@ -17,8 +91,8 @@ add_to_apps_screen = [
 	{
 		"name": "gosmart_retail_pos",
 		"logo": "/assets/gosmart_retail_pos/images/go-150-170.png",
-		"title": "Gosmart Retail POS",
-		"route": "/app/go-smart-pos",
+		"title": "Go-Smart Retail POS",
+		# "route": "/app",
 		# "has_permission": "gosmart_retail_pos.api.permission.has_app_permission"
 	}
 ]
@@ -86,7 +160,10 @@ add_to_apps_screen = [
 
 # before_install = "gosmart_retail_pos.install.before_install"
 # after_install = "gosmart_retail_pos.install.after_install"
-
+after_install = [
+	"gosmart_retail_pos.customization.app_setting.upload_logo_and_set",
+	"gosmart_retail_pos.customization.app_setting.workspace_hide",
+	]
 # Uninstallation
 # ------------
 

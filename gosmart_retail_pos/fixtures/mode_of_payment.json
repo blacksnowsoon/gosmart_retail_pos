@@ -1,0 +1,140 @@
+[
+ {
+  "accounts": [],
+  "docstatus": 0,
+  "doctype": "Mode of Payment",
+  "enabled": 0,
+  "mode_of_payment": "Cheque",
+  "modified": "2025-09-06 17:35:01.787154",
+  "name": "Cheque",
+  "type": "Bank"
+ },
+ {
+  "accounts": [
+   {
+    "company": "Simple POS - Go Smart",
+    "default_account": "1111 - Mobile Wallet - SPGS",
+    "parent": "Other E-Wallets",
+    "parentfield": "accounts",
+    "parenttype": "Mode of Payment"
+   }
+  ],
+  "docstatus": 0,
+  "doctype": "Mode of Payment",
+  "enabled": 1,
+  "mode_of_payment": "Other E-Wallets",
+  "modified": "2025-09-13 00:09:25.309128",
+  "name": "Other E-Wallets",
+  "type": "Phone"
+ },
+ {
+  "accounts": [],
+  "docstatus": 0,
+  "doctype": "Mode of Payment",
+  "enabled": 0,
+  "mode_of_payment": "Wire Transfer",
+  "modified": "2025-09-06 17:35:19.690791",
+  "name": "Wire Transfer",
+  "type": "Bank"
+ },
+ {
+  "accounts": [
+   {
+    "company": "Simple POS - Go Smart",
+    "default_account": "1111 - Mobile Wallet - SPGS",
+    "parent": "Bank Cards",
+    "parentfield": "accounts",
+    "parenttype": "Mode of Payment"
+   }
+  ],
+  "docstatus": 0,
+  "doctype": "Mode of Payment",
+  "enabled": 1,
+  "mode_of_payment": "Bank Cards",
+  "modified": "2025-09-13 00:06:33.820273",
+  "name": "Bank Cards",
+  "type": "Bank"
+ },
+ {
+  "accounts": [],
+  "docstatus": 0,
+  "doctype": "Mode of Payment",
+  "enabled": 0,
+  "mode_of_payment": "Walk-in Customer",
+  "modified": "2025-09-07 00:00:52.024349",
+  "name": "Walk-in Customer",
+  "type": "Cash"
+ },
+ {
+  "accounts": [
+   {
+    "company": "Simple POS - Go Smart",
+    "default_account": "1111 - Mobile Wallet - SPGS",
+    "parent": "Orange Cash",
+    "parentfield": "accounts",
+    "parenttype": "Mode of Payment"
+   }
+  ],
+  "docstatus": 0,
+  "doctype": "Mode of Payment",
+  "enabled": 1,
+  "mode_of_payment": "Orange Cash",
+  "modified": "2025-09-13 00:08:45.673168",
+  "name": "Orange Cash",
+  "type": "Phone"
+ },
+ {
+  "accounts": [
+   {
+    "company": "Simple POS - Go Smart",
+    "default_account": "1110 - Cash - SPGS",
+    "parent": "Cash",
+    "parentfield": "accounts",
+    "parenttype": "Mode of Payment"
+   }
+  ],
+  "docstatus": 0,
+  "doctype": "Mode of Payment",
+  "enabled": 1,
+  "mode_of_payment": "Cash",
+  "modified": "2025-09-13 00:07:17.289529",
+  "name": "Cash",
+  "type": "Cash"
+ },
+ {
+  "accounts": [
+   {
+    "company": "Simple POS - Go Smart",
+    "default_account": "1111 - Mobile Wallet - SPGS",
+    "parent": "Vodaphone Cash",
+    "parentfield": "accounts",
+    "parenttype": "Mode of Payment"
+   }
+  ],
+  "docstatus": 0,
+  "doctype": "Mode of Payment",
+  "enabled": 1,
+  "mode_of_payment": "Vodaphone Cash",
+  "modified": "2025-09-13 00:15:22.081082",
+  "name": "Vodaphone Cash",
+  "type": "Phone"
+ },
+ {
+  "accounts": [
+   {
+    "company": "Simple POS - Go Smart",
+    "default_account": "1111 - Mobile Wallet - SPGS",
+    "parent": "E-And",
+    "parentfield": "accounts",
+    "parenttype": "Mode of Payment"
+   }
+  ],
+  "docstatus": 0,
+  "doctype": "Mode of Payment",
+  "enabled": 1,
+  "mode_of_payment": "E-And",
+  "modified": "2025-09-13 00:08:09.027341",
+  "name": "E-And",
+  "type": "Phone"
+ }
+]

@@ -1,0 +1,21 @@
+{
+ "button_gradients": 1,
+ "button_rounded_corners": 1,
+ "button_shadows": 1,
+ "creation": "2025-09-12 19:00:07.603793",
+ "custom": 0,
+ "custom_overrides": "",
+ "docstatus": 0,
+ "doctype": "Website Theme",
+ "font_properties": "wght:400;500;600;700;800",
+ "idx": 0,
+ "ignored_apps": [],
+ "modified": "2025-09-12 19:00:07.603793",
+ "modified_by": "Administrator",
+ "module": "Gosmart Retail Pos",
+ "name": "Standard POS",
+ "owner": "Administrator",
+ "theme": "Standard POS",
+ "theme_scss": "$enable-shadows: true;\n$enable-gradients: true;\n$enable-rounded: true;\n\n// Bootstrap Variable Overrides\n\n\n// Import themes from installed apps\n@import \"frappe/public/scss/website.bundle\";\n@import \"erpnext/public/scss/website\";\n\n\n\n// Custom Theme\n\n\n:root {\n\t}\n",
+ "theme_url": "/files/website_theme/standard_pos_style.css"
+}
